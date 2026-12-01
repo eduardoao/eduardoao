@@ -1,7 +1,7 @@
 
 **Engenheiro de software com mais de 20 anos de estrada. Transformo sistemas corporativos complexos em coisas que dá para entender, auditar e evoluir.**
 
-🌐 [Portfólio](SEU_LINK_PUBLICO)
+🌐 [Portfólio](https://github.com/eduardoao?tab=repositories)
 
 ## O que eu faço
 - 🗄️ **Dados e ETL:** Oracle SQL, Pentaho/PDI, qualidade e deduplicação de dados
