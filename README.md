@@ -1,23 +1,26 @@
+🇺🇸 English | 🇧🇷 [Português](README.pt-BR.md)
 
-**Engenheiro de software com mais de 20 anos de estrada. Transformo sistemas corporativos complexos em coisas que dá para entender, auditar e evoluir.**
+# Hi, I'm Eduardo.
 
-🌐 [Portfólio](https://github.com/eduardoao?tab=repositories)
+**Software engineer with 20+ years of experience. I turn complex corporate systems into things you can understand, audit and evolve.**
 
-## O que eu faço
-- 🗄️ **Dados e ETL:** Oracle SQL, Pentaho/PDI, qualidade e deduplicação de dados
-- 🧩 **Aplicações:** backend em Java, frontend em Angular, grafos de dependência e análise de impacto
-- 🏗️ **Infraestrutura e IA local:** Proxmox, Docker, infraestrutura como código, LLMs on-premises
+🌐 [Portfolio](YOUR_PUBLIC_LINK)
 
-## Projetos em destaque
-| Projeto | O que resolve | Stack |
+## What I do
+- 🗄️ **Data and ETL:** Oracle SQL, Pentaho/PDI, data quality and deduplication
+- 🧩 **Applications:** Java backends, Angular frontends, dependency graphs and impact analysis
+- 🏗️ **Infrastructure and local AI:** Proxmox, Docker, infrastructure as code, on-premises LLMs
+
+## Featured projects
+| Project | What it solves | Stack |
 |---|---|---|
-| **Analisador de Rubricas** | Mapeia dependências e impacto entre rubricas, variáveis e fórmulas, com simulação de execução e IA local | Java · Angular · SVG |
-| **Homelab como código** | Laboratório de estudo com DNS interno, proxy reverso, VPN e provisionamento automatizado | Proxmox · Terraform · Ansible · Docker |
-| **Base de conhecimento de LLMs** | Ponto único para conversas de várias LLMs, sem duplicidade | Open WebUI · middleware |
+| **Rubric Analyzer** | Maps dependencies and impact between payroll rubrics, variables and formulas, with execution simulation and local AI | Java · Angular · SVG |
+| **Homelab as code** | Study lab with internal DNS, reverse proxy, VPN and automated provisioning | Proxmox · Terraform · Ansible · Docker |
+| **LLM conversation knowledge base** | A single entry point for conversations from several LLMs, without duplicates | Open WebUI · middleware |
 
-## Explorando agora
-- 🎙️ Assistente de voz local para automação no Windows
-- 🤖 Modelos locais com contexto de esquemas de banco de dados
+## Exploring now
+- 🎙️ A local voice assistant for automation on Windows
+- 🤖 Local models with database schemas as context
 
-## Tecnologias
+## Tech
 `Java` `Angular` `Oracle SQL` `Pentaho` `Docker` `Proxmox` `Terraform` `Ansible` `Node.js` `C#/.NET`
