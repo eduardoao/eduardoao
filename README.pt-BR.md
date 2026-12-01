@@ -1,4 +1,4 @@
-
+# Olá, sou o Eduardo 👋
 
 **Engenheiro de software com mais de 20 anos de estrada. Transformo sistemas corporativos complexos em coisas que dá para entender, auditar e evoluir.**
 
