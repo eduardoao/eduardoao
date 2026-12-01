@@ -4,7 +4,7 @@
 
 **Software engineer with 20+ years of experience. I turn complex corporate systems into things you can understand, audit and evolve.**
 
-🌐 [Portfolio](YOUR_PUBLIC_LINK)
+🌐 [Portfólio](https://github.com/eduardoao?tab=repositories)
 
 ## What I do
 - 🗄️ **Data and ETL:** Oracle SQL, Pentaho/PDI, data quality and deduplication
